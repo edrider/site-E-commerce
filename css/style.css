@@ -1,0 +1,53 @@
+.bout{
+    background-color: rgb(227, 135, 14);
+    color: aliceblue;
+    border-radius: 10px;
+}
+
+label{
+     border-radius: 20px;
+
+}
+
+.ol{
+    display: flex;
+    flex-direction: row;
+    list-style: none;
+    justify-content: start;
+    background-color: rgb(90, 87, 80);
+    background-color: 
+}
+header{
+    background-color: rgb(169, 166, 160);
+}
+span{
+    color: rgb(9, 7, 2);
+}
+
+.al{
+    display: flex;
+    list-style: none;
+    justify-content: space-between;
+    gap: 15px;
+}
+
+img{
+    margin-top: 20px;
+    float: left;
+}
+
+.img2{
+     margin-top: 150px;
+    float: left;
+    background-color: rgb(198, 89, 180);
+    
+}
+.tex{
+    float: right;
+    margin-right: 200px;
+    background-color: blanchedalmond;
+}
+
+.ph{
+    background-color: rgb(147, 122, 73);
+}
